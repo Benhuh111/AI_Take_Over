@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* Light mode defaults */
+body {
+  @apply bg-white text-black antialiased;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-700 transition-colors;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-md px-4 py-2 bg-indigo-600 text-white shadow-glow hover:brightness-110 active:translate-y-px transition focus:outline-none focus:ring-2 focus:ring-indigo-400 dark:focus:ring-dominion-accent;
+}
+
+.card {
+  @apply rounded-xl bg-white border border-black/10 shadow;
+}
+
+.input {
+  @apply w-full rounded-md bg-white border border-black/20 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400 placeholder-black/40;
+}
+
+.label {
+  @apply text-sm text-black/80 mb-1 block;
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+/* Dark mode overrides */
+.dark body {
+  @apply bg-dominion-bg text-white;
+}
+
+.dark a {
+  @apply text-dominion-accent hover:text-dominion-primary;
+}
+
+.dark .btn {
+  @apply bg-dominion-primary;
+}
+
+.dark .card {
+  @apply bg-dominion-surface/60 backdrop-blur border border-white/10;
+}
+
+.dark .input {
+  @apply bg-black/30 border border-white/10 focus:ring-dominion-accent placeholder-white/40;
+}
+
+.dark .label {
+  @apply text-white/80;
+}
+
+
